@@ -7,6 +7,20 @@
 
 An institutional, 100% local **Retrieval-Augmented Generation (RAG)** and **Statistical Sentiment Calibration** engine designed to extract **Post-Earnings Announcement Drift (PEAD)** alpha from corporate earnings call transcripts and SEC Form 10-K/10-Q filings without cloud data leakage, context-window truncation, or temporal look-ahead bias.
 
+<p align="center">
+  <a href="docs/finrag-infographic.png">
+    <img src="docs/finrag-infographic.png" alt="Earnings-Call RAG (finrag) Architecture & Performance Infographic" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+| 🎬 Cinematic Video Overview | 📑 Executive Slide Deck (PDF) | 🖼️ High-Res Infographic |
+| :---: | :---: | :---: |
+| [**Watch `finrag-overview.mp4` on Google Drive**](https://drive.google.com/file/d/1EgOByEgQx3Z7__HQkCu-87dfSXapbJYU/view?usp=sharing) | [**View `finrag-walkthrough.pdf`**](docs/finrag-walkthrough.pdf) | [**Open `finrag-infographic.png`**](docs/finrag-infographic.png) |
+
+</div>
+
 ---
 
 ## Executive Summary & Key Contributions
@@ -69,6 +83,8 @@ earnings-call-rag/
 │   └── ablation.yaml               # 4-Model NLP Ablation & Slippage Decay configuration
 ├── docs/
 │   ├── README.md                   # Documentation hub & navigation index
+│   ├── finrag-infographic.png      # High-resolution pipeline & performance infographic
+│   ├── finrag-walkthrough.pdf      # Executive technical walkthrough slide deck (PDF)
 │   ├── research-paper.md           # Full academic whitepaper & mathematical derivations
 │   ├── technical-blog-post.md      # 5-part engineering & quantitative NLP narrative
 │   ├── architecture.md             # Dataflow diagrams & REQ-to-code traceability matrix

@@ -4,6 +4,22 @@ Welcome to the institutional documentation suite for **`finrag`**, a 100% local 
 
 ---
 
+## Executive Multimedia & Visual Presentations
+
+<p align="center">
+  <a href="finrag-infographic.png">
+    <img src="finrag-infographic.png" alt="Earnings-Call RAG (finrag) Architecture & Performance Infographic" width="100%" />
+  </a>
+</p>
+
+| Asset | Format | Description |
+| :--- | :---: | :--- |
+| **[Architecture & Performance Infographic (`finrag-infographic.png`)](finrag-infographic.png)** | `PNG` | Visual summary of $T+1$ alignment, speaker-role chunking, local BGE retrieval, Llama-3 JSON extraction, Platt/Isotonic calibration, and 4-model ablation benchmarks |
+| **[Cinematic Project Overview (`finrag-overview.mp4`)](https://drive.google.com/file/d/1EgOByEgQx3Z7__HQkCu-87dfSXapbJYU/view?usp=sharing)** | `MP4 (Google Drive)` | Narrated deep dive into why financial LLMs fail in production and how speaker-segmented RAG + purged CPCV eliminates look-ahead bias |
+| **[Executive Slide Presentation (`finrag-walkthrough.pdf`)](finrag-walkthrough.pdf)** | `PDF` | Complete slide deck covering PEAD mathematics, executive divergence features, Platt scaling, and slippage decay stress tests |
+
+---
+
 ## Documentation Index
 
 1. **[Research Whitepaper (`research-paper.md`)](research-paper.md)**  
