@@ -1,0 +1,22 @@
+# Ablation & Slippage Decay Stress-Test Configuration
+seed: 42
+
+ingestion:
+  num_events: 400
+  enforce_t_plus_1_close: true
+
+rag:
+  top_k: 5
+  max_cosine_distance: 0.85
+
+calibration:
+  method: "platt_scaling"
+  primary_horizon: 20
+
+backtest:
+  cpcv_groups: 6
+  cpcv_test_groups: 2
+  forecast_horizon_days: 20
+  transaction_cost_bps: 10.0
+  slippage_grid_bps: [10.0, 20.0, 30.0, 38.4, 50.0]
+  num_trials: 50
